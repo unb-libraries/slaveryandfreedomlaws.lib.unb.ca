@@ -166,7 +166,6 @@
     "drupal/jquery_ui_touch_punch": "^1",
     "drupal/leaflet": "^10",
     "drupal/leaflet_more_maps": "^2",
-    "drupal/views_data_export": "^1",
     "drupal/mgv": "^2",
     "drupal/node_edit_protection": "^1",
     "drupal/pathauto": "^1",
@@ -176,16 +175,18 @@
     "drupal/search_api": "^1",
     "drupal/search_api_solr": "^4",
     "drupal/simple_sitemap": "^4",
+    "drupal/text_with_summary": "^1",
     "drupal/token": "^1",
     "drupal/twig_field_value": "^2",
     "drupal/twig_tweak": "^3",
+    "drupal/views_data_export": "^1",
     "furf/jquery-ui-touch-punch": "dev-master",
     "geocoder-php/nominatim-provider": "^5",
     "harvesthq/chosen": "^1",
     "oomphinc/composer-installers-extender": "^2",
     "simeydotme/jquery-ui-slider-pips": "^2",
-    "unb-libraries/saml_features": "dev-10.x-1.x",
-    "unb-libraries/composer-drupal-scaffold": "^11"
+    "unb-libraries/composer-drupal-scaffold": "^11",
+    "unb-libraries/saml_features": "dev-10.x-1.x"
   },
   "require-dev": {
     "unb-libraries/drupal-development-libraries": "^11"

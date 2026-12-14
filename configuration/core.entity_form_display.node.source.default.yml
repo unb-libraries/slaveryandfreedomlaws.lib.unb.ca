@@ -6,7 +6,7 @@ dependencies:
     - field.field.node.source.body
     - node.type.source
   module:
-    - text
+    - text_with_summary
 id: node.source.default
 targetEntityType: node
 bundle: source

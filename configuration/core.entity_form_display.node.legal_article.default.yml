@@ -23,6 +23,7 @@ dependencies:
     - datetime
     - file
     - text
+    - text_with_summary
 id: node.legal_article.default
 targetEntityType: node
 bundle: legal_article

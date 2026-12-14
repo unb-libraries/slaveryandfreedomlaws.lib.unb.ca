@@ -20,7 +20,7 @@ dependencies:
     - field.field.node.legal_article.field_source
     - node.type.legal_article
   module:
-    - text
+    - text_with_summary
     - user
 id: node.legal_article.teaser
 targetEntityType: node
