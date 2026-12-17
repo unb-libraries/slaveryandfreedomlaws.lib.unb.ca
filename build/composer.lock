@@ -194,16 +194,16 @@
         },
         {
             "name": "commerceguys/addressing",
-            "version": "v2.3.3",
+            "version": "v2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/commerceguys/addressing.git",
-                "reference": "390ebd12f93cb1c12b0f89d2bf0d6d67c29e5e99"
+                "reference": "164051e14fde8e2805096035c83964f36af22e62"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/commerceguys/addressing/zipball/390ebd12f93cb1c12b0f89d2bf0d6d67c29e5e99",
-                "reference": "390ebd12f93cb1c12b0f89d2bf0d6d67c29e5e99",
+                "url": "https://api.github.com/repos/commerceguys/addressing/zipball/164051e14fde8e2805096035c83964f36af22e62",
+                "reference": "164051e14fde8e2805096035c83964f36af22e62",
                 "shasum": ""
             },
             "require": {
@@ -223,7 +223,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "2.x-dev"
+                    "dev-main": "2.x-dev"
                 }
             },
             "autoload": {
@@ -252,10 +252,10 @@
             ],
             "support": {
                 "issues": "https://github.com/commerceguys/addressing/issues",
-                "source": "https://github.com/commerceguys/addressing/tree/v2.3.3"
+                "source": "https://github.com/commerceguys/addressing/tree/v2.4.0"
             },
-            "time": "2026-11-17T19:39:57+00:00",
-            "published-time": "2026-11-17T19:40:57+00:00"
+            "time": "2026-12-13T08:21:08+00:00",
+            "published-time": "2026-12-14T08:45:43+00:00"
         },
         {
             "name": "composer/installers",
@@ -3179,16 +3179,16 @@
         },
         {
             "name": "drupal/geocoder_field",
-            "version": "4.38.0",
+            "version": "12.0.0",
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/geocoder": "*"
             },
             "type": "metapackage",
             "extra": {
                 "drupal": {
-                    "version": "8.x-4.38",
-                    "datestamp": "1790705572",
+                    "version": "12.0.0",
+                    "datestamp": "1797264438",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3226,7 +3226,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/geocoder"
             },
-            "published-time": "2026-09-29T18:12:20+00:00"
+            "published-time": "2026-12-14T16:06:58+00:00"
         },
         {
             "name": "drupal/geofield",
@@ -4224,27 +4224,27 @@
         },
         {
             "name": "drupal/pdfpreview",
-            "version": "1.2.0",
+            "version": "1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/pdfpreview.git",
-                "reference": "8.x-1.2"
+                "reference": "8.x-1.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/pdfpreview-8.x-1.2.zip",
-                "reference": "8.x-1.2",
-                "shasum": "51320dc365d35b0b5b4525ccc0ccbb793a74b8fb"
+                "url": "https://ftp.drupal.org/files/projects/pdfpreview-8.x-1.3.zip",
+                "reference": "8.x-1.3",
+                "shasum": "c4f2fd393b520c7516a6509fdf7a4ddabb4a165b"
             },
             "require": {
-                "drupal/core": "^10 || ^11",
-                "drupal/imagemagick": "^3.7 || ^4.0"
+                "drupal/core": "^10.3 || ^11 || ^12",
+                "drupal/imagemagick": "^4.0 || ^5.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.2",
-                    "datestamp": "1717712996",
+                    "version": "8.x-1.3",
+                    "datestamp": "1797375133",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4264,19 +4264,18 @@
                 {
                     "name": "mstrelan",
                     "homepage": "https://www.drupal.org/user/314289"
-                },
-                {
-                    "name": "pbuyle",
-                    "homepage": "https://www.drupal.org/user/215342"
                 }
             ],
             "description": "PDFPreview lets you show a preview of PDF files.",
             "homepage": "https://drupal.org/project/pdfpreview",
+            "keywords": [
+                "Actively maintained"
+            ],
             "support": {
                 "source": "https://cgit.drupalcode.org/pdfpreview",
                 "issues": "https://drupal.org/project/issues/pdfpreview"
             },
-            "published-time": "2024-06-06T22:29:50+00:00"
+            "published-time": "2026-12-15T22:50:56+00:00"
         },
         {
             "name": "drupal/rat",
@@ -4754,6 +4753,10 @@
             ],
             "description": "Provides an extensive MIME types management API",
             "homepage": "https://www.drupal.org/project/sophron",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/sophron"
             },
@@ -4803,6 +4806,10 @@
             ],
             "description": "Defines the text_with_summary field type.",
             "homepage": "https://drupal.org/project/text_with_summary",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/text_with_summary",
                 "issues": "https://drupal.org/project/issues/text_with_summary"
@@ -5676,16 +5683,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
@@ -5784,7 +5791,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -5800,8 +5807,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:25:19+00:00",
-            "published-time": "2026-12-15T23:25:55+00:00"
+            "time": "2026-12-17T00:46:39+00:00",
+            "published-time": "2026-12-17T00:47:48+00:00"
         },
         {
             "name": "guzzlehttp/promises",
