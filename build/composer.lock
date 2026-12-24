@@ -3179,7 +3179,7 @@
         },
         {
             "name": "drupal/geocoder_field",
-            "version": "12.0.0",
+            "version": "12.0.1",
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/geocoder": "*"
@@ -3187,8 +3187,8 @@
             "type": "metapackage",
             "extra": {
                 "drupal": {
-                    "version": "12.0.0",
-                    "datestamp": "1797264438",
+                    "version": "12.0.1",
+                    "datestamp": "1797853991",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3218,7 +3218,7 @@
                 }
             ],
             "description": "Geocodes the content of a field and stores the result in other field and vice-versa.",
-            "homepage": "https://www.drupal.org/project/geocoder",
+            "homepage": "https://classic.drupal.org/project/geocoder",
             "keywords": [
                 "Actively maintained",
                 "Content editing experience"
@@ -3226,7 +3226,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/geocoder"
             },
-            "published-time": "2026-12-14T16:06:58+00:00"
+            "published-time": "2026-12-21T11:52:51+00:00"
         },
         {
             "name": "drupal/geofield",
@@ -3561,7 +3561,7 @@
                 }
             ],
             "description": "Provides an image toolkit to integrate ImageMagick with the Image API.",
-            "homepage": "https://www.drupal.org/project/imagemagick",
+            "homepage": "https://classic.drupal.org/project/imagemagick",
             "keywords": [
                 "Media",
                 "Minimally maintained"
@@ -7291,16 +7291,16 @@
         },
         {
             "name": "pear/pear-core-minimal",
-            "version": "v1.10.18",
+            "version": "v1.10.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/pear-core-minimal.git",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1"
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
+                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/76a4e650ca610b042ecfee523ef51390db89c0ca",
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca",
                 "shasum": ""
             },
             "require": {
@@ -7329,6 +7329,11 @@
                     "name": "Christian Weiske",
                     "email": "cweiske@php.net",
                     "role": "Lead"
+                },
+                {
+                    "name": "Chuck Burgess",
+                    "email": "ashnazg@php.net",
+                    "role": "Lead"
                 }
             ],
             "description": "Minimal set of PEAR core files to be used as composer dependency",
@@ -7336,8 +7341,8 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=PEAR",
                 "source": "https://github.com/pear/pear-core-minimal"
             },
-            "time": "2025-12-14T20:37:07+00:00",
-            "published-time": "2026-01-25T18:45:15+00:00"
+            "time": "2026-12-21T16:40:37+00:00",
+            "published-time": "2026-12-21T16:48:05+00:00"
         },
         {
             "name": "pear/pear_exception",
@@ -7507,20 +7512,20 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.21.0",
+            "version": "1.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/8fdd81fe05de32d28b33391771124a6080f6b8ce",
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0|^2.0",
+                "composer-plugin-api": "^1.0 || ^2.2",
                 "php": "^7.1 || ^8.0"
             },
             "conflict": {
@@ -7535,11 +7540,9 @@
                 "psr/http-message-implementation": "*"
             },
             "require-dev": {
-                "composer/composer": "^1.0.2|^2.0",
+                "composer/composer": "^2.2.27",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
-                "sebastian/comparator": "^3.0.5 || ^4.0.8",
                 "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
@@ -7579,10 +7582,10 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.21.0"
+                "source": "https://github.com/php-http/discovery/tree/1.22.0"
             },
-            "time": "2026-11-29T13:21:59+00:00",
-            "published-time": "2026-11-29T13:22:22+00:00"
+            "time": "2026-12-22T15:19:57+00:00",
+            "published-time": "2026-12-22T15:21:17+00:00"
         },
         {
             "name": "php-http/guzzle7-adapter",
@@ -12293,16 +12296,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v3.32.0",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "2b7fbfe19db684d368a8543aa6c36cca915a1c65"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/2b7fbfe19db684d368a8543aa6c36cca915a1c65",
-                "reference": "2b7fbfe19db684d368a8543aa6c36cca915a1c65",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -12357,7 +12360,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.32.0"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -12369,8 +12372,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-19T18:43:43+00:00",
-            "published-time": "2026-12-19T18:43:57+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "unb-libraries/composer-drupal-scaffold",
